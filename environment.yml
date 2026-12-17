@@ -1,0 +1,14 @@
+name: wwatch
+channels:
+  - conda-forge
+dependencies:
+  - dask
+  - netcdf4
+  - cartopy
+  - xarray
+  - cfgrib
+  - requests
+  - eccodes
+  - matplotlib
+  - python=3.12
+prefix: /opt/homebrew/Caskroom/miniforge/base/envs/wwatch
